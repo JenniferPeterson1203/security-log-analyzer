@@ -1,0 +1,12 @@
+[
+    {
+        "type": "SQL Injection Attempt",
+        "ip": "198.51.100.12",
+        "evidence": "198.51.100.12 - - [04/Jul/2026:17:35:22] \"GET /search?id=1%20UNION%20SELECT%20username,%20password%20FROM%20users HTTP/1.1\" 200"
+    },
+    {
+        "type": "Possible Brute Force Attack",
+        "ip": "203.0.113.5",
+        "evidence": "Threshold reached: 5 failed login attempts."
+    }
+]
